@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 عرض حصري - افضل انواع المرطيبات</title>
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- خط عربي عصري -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* ===== إعدادات البداية ===== */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            padding: 20px 10px;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px; /* عرض مناسب للموبايل والتابلت */
+            background: #ffffff;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+            overflow: hidden;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* ===== الشريط العلوي ===== */
+        .main-header {
+            background: linear-gradient(135deg, #fbc02d, #f57f17);
+            text-align: center;
+            padding: 18px;
+            font-size: 28px;
+            font-weight: 900;
+            color: #1b1b1b;
+            border-radius: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(245, 127, 23, 0.3);
+            letter-spacing: 1px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* ===== بطاقات المنتجات ===== */
+        .product-card {
+            background: #fff;
+            margin-bottom: 25px;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid #f0f0f0;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .product-card:hover { transform: translateY(-8px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .product-image-wrap {
+            background: #f8f9fa;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .product-card img {
+            width: 80%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            transition: transform 0.5s;
+        }
+        .product-card:hover img { transform: scale(1.05); }
+        
+        /* شارات السعر والطلب */
+        .price-tag {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 15px;
+            font-weight: 900;
+            font-size: 22px;
+            box-shadow: 0 4px 10px rgba(27, 94, 32, 0.3);
+            line-height: 1.2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 2px solid #fff;
+        }
+        .price-tag small { font-size: 14px; font-weight: normal; }
+        
+        .best-seller {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #ffeb3b;
+            color: #333;
+            font-weight: 800;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 13px;
+            box-shadow: 0 2px 8px rgba(255, 235, 59, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .btn-order-now {
+            display: block;
+            width: 90%;
+            margin: 15px auto 20px;
+            background: linear-gradient(135deg, #ff9800, #f57c00);
+            color: #fff;
+            padding: 14px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(245, 124, 0, 0.4);
+        }
+        .btn-order-now:hover { transform: scale(1.02); box-shadow: 0 6px 15px rgba(245, 124, 0, 0.5); }
+
+        /* ===== شريط التوصيل المجاني ===== */
+        .delivery-banner {
+            background: linear-gradient(90deg, #1a1a1a, #2d2d2d, #1a1a1a);
+            color: #ffeb3b;
+            text-align: center;
+            padding: 14px;
+            font-weight: 700;
+            font-size: 18px;
+            border-radius: 50px;
+            margin: 20px 0;
+            box-shadow: inset 0 0 15px rgba(255, 235, 59, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* ===== طرق الدفع ===== */
+        .payment-section {
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            background: #fff;
+            border: 1px solid #eee;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+        .payment-section h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            font-size: 22px;
+            font-weight: 700;
+            border-bottom: 2px dashed #eee;
+            padding-bottom: 10px;
+        }
+        .payment-methods { display: flex; flex-direction: column; gap: 10px; }
+        .method-box {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 12px;
+            border: 1px solid #e9ecef;
+            transition: all 0.2s;
+        }
+        .method-box:hover { background: #e9ecef; }
+        .method-icon {
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px;
+            color: white;
+        }
+        .method-details { display: flex; flex-direction: column; flex: 1; }
+        .method-title { font-weight: bold; font-size: 15px; }
+        .method-desc { color: #6c757d; font-size: 12px; }
+
+        /* ===== العداد الزمني ===== */
+        .timer-section {
+            background: linear-gradient(135deg, #b71c1c, #c62828);
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(198, 40, 40, 0.3);
+        }
+        .timer-text { color: #fff; font-weight: bold; text-align: center; margin-bottom: 10px; font-size: 16px; display: flex; justify-content: center; gap: 5px;}
+        .timer-box { display: flex; justify-content: center; gap: 15px; }
+        .time-unit {
+            background: #fff;
+            padding: 5px 10px;
+            border-radius: 10px;
+            text-align: center;
+            min-width: 50px;
+        }
+        .time-unit span { display: block; font-size: 28px; font-weight: 900; color: #b71c1c; }
+        .time-unit label { font-size: 10px; color: #555; font-weight: bold; }
+
+        /* ===== نموذج الطلب المطور ===== */
+        .form-wrapper {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 0 0 2px #fbc02d inset; /* إطار ذهبي */
+            margin: 10px 0;
+        }
+        .form-header { text-align: center; margin-bottom: 20px; }
+        .form-header h4 { color: #2e7d32; font-weight: 800; }
+        .form-header p { color: #888; font-size: 13px; }
+
+        .product-selector {
+            background: #f1f8e9;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #e8f5e9;
+        }
+        .product-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .product-option:last-child { margin-bottom: 0; }
+        .product-option:hover { background: #e8f5e9; }
+        .product-option input[type="radio"] { accent-color: #2e7d32; width: 18px; height: 18px; margin-left: 5px;}
+        
+        .input-group {
+            position: relative;
+            margin-bottom: 12px;
+        }
+        .input-group i {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #adb5bd;
+            font-size: 16px;
+        }
+        .input-group input, .input-group select {
+            width: 100%;
+            padding: 15px 45px 15px 15px;
+            border: 1px solid #e9ecef;
+            background: #fafafa;
+            border-radius: 12px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.3s;
+        }
+        .input-group input:focus, .input-group select:focus {
+            border-color: #2e7d32;
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.1);
+        }
+        
+        .split-row {
+            display: flex;
+            gap: 10px;
+        }
+        .split-row .input-group { flex: 1; }
+
+        .btn-submit {
+            width: 100%;
+            background: linear-gradient(135deg, #fdd835, #f9a825);
+            border: none;
+            padding: 18px;
+            font-weight: 900;
+            font-size: 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            color: #1b1b1b;
+            transition: all 0.3s;
+            box-shadow: 0 6px 15px rgba(249, 168, 37, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .btn-submit:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(249, 168, 37, 0.5); }
+
+        /* ===== تذييل الصفحة ===== */
+        .footer-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 10px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .feature-item {
+            text-align: center;
+            font-size: 11px;
+            font-weight: 600;
+            color: #555;
+        }
+        .feature-item i { font-size: 30px; margin-bottom: 8px; display: block; background: #e8f5e9; padding: 10px; border-radius: 15px; color: #2e7d32; }
+
+        /* ===== النافذة المنبثقة (Modal) المتطورة ===== */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            padding: 20px;
+        }
+        .modal-overlay.active { display: flex; opacity: 1; }
+        .modal-box {
+            background: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 30px;
+            padding: 40px 25px;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+            transform: scale(0.9) translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .modal-box::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+            background: linear-gradient(90deg, #fbc02d, #2e7d32, #fbc02d);
+        }
+        .modal-overlay.active .modal-box { transform: scale(1) translateY(0); }
+        
+        .modal-icon-wrap {
+            width: 80px; height: 80px; background: #e8f5e9;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            margin: -60px auto 15px auto; border: 4px solid #fff; box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .modal-icon-wrap i { font-size: 35px; color: #2e7d32; }
+        
+        .modal-title { font-size: 24px; font-weight: 800; color: #2e7d32; margin-bottom: 5px; }
+        .modal-subtitle { color: #6c757d; font-size: 14px; margin-bottom: 15px; }
+        
+        .modal-details-grid {
+            background: #f8f9fa; padding: 15px; border-radius: 15px;
+            border: 1px solid #eee; margin: 15px 0; text-align: right;
+        }
+        .modal-detail-row {
+            display: flex; justify-content: space-between; padding: 8px 0;
+            border-bottom: 1px dashed #e9ecef; font-size: 14px;
+        }
+        .modal-detail-row:last-child { border-bottom: none; }
+        .modal-detail-row span:last-child { font-weight: bold; color: #2e7d32; }
+        
+        .modal-order-num { font-size: 12px; color: #aaa; margin: 10px 0; }
+        .modal-close-btn {
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: #fff; border: none; padding: 14px 40px; border-radius: 50px;
+            font-size: 16px; font-weight: bold; cursor: pointer; transition: all 0.3s;
+            margin-top: 10px; width: 100%;
+        }
+        .modal-close-btn:hover { transform: scale(1.02); box-shadow: 0 5px 15px rgba(46, 125, 50, 0.3); }
+
+        /* ===== التجاوب للجوال ===== */
+        @media (max-width: 400px) {
+            .split-row { flex-direction: column; gap: 0; }
+            .footer-features { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="mainContainer">
+    
+    <!-- رأس الصفحة -->
+    <div class="main-header">
+        <i class="fas fa-bolt" style="color:#fff; background:#1a1a1a; padding:5px 10px; border-radius:10px;"></i>
+        عرض اليوم فقط
+    </div>
+
+    <!-- بطاقة المنتج 1 -->
+    <div class="product-card" data-product="فايرنهايت + جووب = 299 د.ل" data-price="299">
+        <div class="product-image-wrap">
+            <img src="assets/images/image_1.png" alt="عطر جووب وفايرنهايت">
+        </div>
+        <span class="best-seller"><i class="fas fa-fire"></i> الأكثر طلباً</span>
+        <div class="price-tag">299 <small>د.ل</small></div>
+        <button class="btn-order-now" onclick="scrollToForm('كريمة ترطيب = 299 د.ل')">
+            <i class="fas fa-shopping-cart"></i> اطلب الآن
+        </button>
+    </div>
+
+    <!-- بطاقة المنتج 2 -->
+    <div class="product-card" data-product="فايرنهايت + جووب + كولان = 350 د.ل" data-price="350">
+        <div class="product-image-wrap">
+            <img src="./assets/images/image_2.png" alt="عطر جووب وفايرنهايت والأزرق">
+        </div>
+        <div class="price-tag">350 <small>د.ل</small></div>
+        <button class="btn-order-now" onclick="scrollToForm('كريمة ترطيب + حاجة تانية = 350 د.ل')">
+            <i class="fas fa-shopping-cart"></i> اطلب الآن
+        </button>
+    </div>
+
+    <!-- شريط التوصيل -->
+    <div class="delivery-banner">
+        <i class="fas fa-truck-fast"></i> التوصيل بالمجان لجميع مدن ليبيا
+    </div>
+
+    <!-- طرق الدفع -->
+    <div class="payment-section">
+        <h3><i class="fas fa-wallet"></i> طرق الدفع عند الاستلام</h3>
+        <div class="payment-methods">
+            <div class="method-box">
+                <div class="method-icon" style="background: #e67e22;"><i class="fas fa-exchange-alt"></i></div>
+                <div class="method-details">
+                    <span class="method-title">تحويل بنكي / فوري</span>
+                    <span class="method-desc">الدفع عبر التطبيقات البنكية عند الاستلام</span>
+                </div>
+                <i class="fas fa-check-circle" style="color:#2e7d32; font-size:20px;"></i>
+            </div>
+            <div class="method-box">
+                <div class="method-icon" style="background: #2980b9;"><i class="fas fa-credit-card"></i></div>
+                <div class="method-details">
+                    <span class="method-title">بطاقة خدمات (ATM)</span>
+                    <span class="method-desc">استخدام البطاقة البنكية عبر جهاز المندوب</span>
+                </div>
+                <i class="fas fa-check-circle" style="color:#2e7d32; font-size:20px;"></i>
+            </div>
+            <div class="method-box">
+                <div class="method-icon" style="background: #27ae60;"><i class="fas fa-money-bill-wave"></i></div>
+                <div class="method-details">
+                    <span class="method-title">دفع نقداً (كاش)</span>
+                    <span class="method-desc">تسليم المبلغ نقداً للمندوب عند الاستلام</span>
+                </div>
+                <i class="fas fa-check-circle" style="color:#2e7d32; font-size:20px;"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- العداد -->
+    <div class="timer-section">
+        <div class="timer-text"><i class="fas fa-hourglass-half"></i> العروض تنتهي خلال:</div>
+        <div class="timer-box">
+            <div class="time-unit"><span id="hours">23</span><label>ساعة</label></div>
+            <div class="time-unit"><span id="minutes">59</span><label>دقيقة</label></div>
+            <div class="time-unit"><span id="seconds">50</span><label>ثانية</label></div>
+        </div>
+    </div>
+
+    <!-- النموذج -->
+    <div class="form-wrapper" id="orderFormSection">
+        <div class="form-header">
+            <h4><i class="fas fa-gem" style="color:#fbc02d;"></i> احجز طلبك الآن</h4>
+            <p>املأ البيانات بدقة وسنقوم بتوصيل الطلب لباب منزلك</p>
+        </div>
+        
+        <form id="orderForm">
+            <div class="product-selector" id="productSelector">
+                <label class="product-option">
+                    <input type="radio" name="product" value="كريمة ترطيب= 299 د.ل" checked>
+                    <i class="fas fa-circle" style="color:#e67e22; font-size:8px;"></i> كريمة ترطيب = 299 د.ل
+                </label>
+                <label class="product-option">
+                    <input type="radio" name="product" value="كريمة ترطيب + حاجة تانية مليحة = 350 د.ل">
+                    <i class="fas fa-circle" style="color:#e67e22; font-size:8px;"></i>كريمة ترطيب+ حاجة مليحة = 350 د.ل
+                </label>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" id="customerName" placeholder="الاسم الثلاثي (مثال: أحمد علي محمد)" required>
+            </div>
+            
+            <div class="split-row">
+                <div class="input-group">
+                    <i class="fas fa-phone-alt"></i>
+                    <input type="tel" id="customerPhone" placeholder="رقم الهاتف" required>
+                </div>
+                <div class="input-group" style="flex: 0.6;">
+                    <select id="countryCode">
+                        <option value="+218">🇱🇾 +218</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-location-dot"></i>
+                <input type="text" id="customerCity" placeholder="المدينة / المنطقة" required>
+            </div>
+            
+            <button type="submit" class="btn-submit">
+                <i class="fas fa-paper-plane"></i> إرسال الطلب
+            </button>
+        </form>
+    </div>
+
+    <!-- التذييل -->
+    <div class="footer-features">
+        <div class="feature-item"><i class="fas fa-rotate-left"></i> ضمانة إرجاع</div>
+        <div class="feature-item"><i class="fas fa-medal"></i> ضمان الجودة</div>
+        <div class="feature-item"><i class="fas fa-hand-holding-dollar"></i> الدفع عند الاستلام</div>
+        <div class="feature-item"><i class="fas fa-truck-fast"></i> توصيل مجاني</div>
+    </div>
+</div>
+
+<!-- ===== نافذة الطلب المنبثقة (Modal) المحسنة ===== -->
+<div class="modal-overlay" id="successModal">
+    <div class="modal-box">
+        <div class="modal-icon-wrap"><i class="fas fa-check-circle"></i></div>
+        <div class="modal-title">تم استلام طلبك!</div>
+        <div class="modal-subtitle">سيقوم فريقنا بالتواصل معك قريباً.</div>
+        
+        <div class="modal-details-grid">
+            <div class="modal-detail-row"><span>المنتج المختار:</span><span id="mProduct">-</span></div>
+            <div class="modal-detail-row"><span>اسم العميل:</span><span id="mName">-</span></div>
+            <div class="modal-detail-row"><span>رقم الهاتف:</span><span id="mPhone">-</span></div>
+            <div class="modal-detail-row"><span>المدينة:</span><span id="mCity">-</span></div>
+        </div>
+        
+        <div class="modal-order-num" id="mOrderNum">#10392</div>
+        <button class="modal-close-btn" id="closeModalBtn"><i class="fas fa-check"></i> حسناً، شكراً</button>
+    </div>
+</div>
+
+<!-- ===== جافاسكريبت ذكي ===== -->
+<script>
+    // 1. العداد التنازلي الفائق الدقة
+    let totalSeconds = 86390; // 23:59:50
+    function updateTimer() {
+        if(totalSeconds > 0) totalSeconds--; else totalSeconds = 86390;
+        let h = Math.floor(totalSeconds / 3600);
+        let m = Math.floor((totalSeconds % 3600) / 60);
+        let s = totalSeconds % 60;
+        document.getElementById('hours').innerText = h < 10 ? '0' + h : h;
+        document.getElementById('minutes').innerText = m < 10 ? '0' + m : m;
+        document.getElementById('seconds').innerText = s < 10 ? '0' + s : s;
+    }
+    setInterval(updateTimer, 1000);
+
+    // 2. دالة التمرير التلقائي للنموذج عند الضغط على "اطلب الآن"
+    function scrollToForm(productName) {
+        // تحديد المنتج في النموذج تلقائياً
+        const radios = document.querySelectorAll('input[name="product"]');
+        radios.forEach(radio => {
+            if(radio.value === productName) {
+                radio.checked = true;
+            }
+        });
+        // التمرير نحو النموذج
+        document.getElementById('orderFormSection').scrollIntoView({ 
+            behavior: 'smooth', 
+            block: 'center' 
+        });
+    }
+
+    // 3. معالجة إرسال النموذج وإظهار النافذة المنبثقة
+    const form = document.getElementById('orderForm');
+    const modal = document.getElementById('successModal');
+    const closeBtn = document.getElementById('closeModalBtn');
+    
+    const mProduct = document.getElementById('mProduct');
+    const mName = document.getElementById('mName');
+    const mPhone = document.getElementById('mPhone');
+    const mCity = document.getElementById('mCity');
+    const mOrderNum = document.getElementById('mOrderNum');
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); // منع إعادة تحميل الصفحة
+
+        // قراءة البيانات
+        const selectedProduct = document.querySelector('input[name="product"]:checked');
+        const name = document.getElementById('customerName').value;
+        const phone = document.getElementById('customerPhone').value;
+        const city = document.getElementById('customerCity').value;
+        const countryCode = document.getElementById('countryCode').value;
+
+        if(!selectedProduct || !name || !phone || !city) {
+            alert('يرجى تعبئة جميع الحقول بشكل صحيح.');
+            return;
+        }
+
+        // تعبئة بيانات النافذة المنبثقة
+        mProduct.innerText = selectedProduct.value;
+        mName.innerText = name;
+        mPhone.innerText = `${countryCode} ${phone}`;
+        mCity.innerText = city;
+        mOrderNum.innerText = `رقم الطلب: #${Math.floor(100000 + Math.random() * 900000)}`;
+
+        // إظهار النافذة
+        modal.classList.add('active');
+        
+        // تفريغ النموذج (اختياري)
+        form.reset(); 
+    });
+
+    // إغلاق النافذة عند الضغط على الزر
+    closeBtn.addEventListener('click', function() {
+        modal.classList.remove('active');
+    });
+
+    // إغلاق النافذة عند الضغط خارجها
+    window.addEventListener('click', function(event) {
+        if (event.target === modal) {
+            modal.classList.remove('active');
+        }
+    });
+</script>
+
+</body>
+</html>
